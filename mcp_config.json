@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "mcp-dbt-snowflake": {
+      "command": "C:\\Users\\User\\Projects\\mcp-dbt-snowflake\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\User\\Projects\\mcp-dbt-snowflake\\main.py"
+      ],
+      "env": {
+        "SNOWFLAKE_ACCOUNT": "",
+        "SNOWFLAKE_USER": "MCP_USER",
+        "SNOWFLAKE_PASSWORD": "",
+        "SNOWFLAKE_ROLE": "MCP_DBT_ROLE",
+        "SNOWFLAKE_WAREHOUSE": "MCP_DBT_WH",
+        "SNOWFLAKE_DATABASE": "SNOWFLAKE_SAMPLE_DATA",
+        "SNOWFLAKE_SCHEMA": "TPCH_SF100",
+        "SNOWFLAKE_AUTHENTICATOR": "snowflake"
+      }
+    }
+  }
+}
