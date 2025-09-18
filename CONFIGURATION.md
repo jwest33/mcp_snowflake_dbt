@@ -60,11 +60,9 @@ The MCP dbt-Snowflake server uses `.env` as the single source of truth for all c
 
 ## Files
 
-- `.env` - Your configuration (not in git)
-- `.env.example` - Template (in git)
+- `.env` - Your configuration (not in git, copy, rename and update `.env.example`)
 - `scripts/generate_direct_sql.py` - Generates SQL from `.env`
 - `scripts/setup_mcp_database.py` - Creates database from `.env`
-- `docs/SETUP_WORKFLOW.md` - Detailed workflow documentation
 
 ## Benefits
 
